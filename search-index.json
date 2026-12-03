@@ -290,13 +290,6 @@
     "tokens": "overview send document api should used attach documents 40mib size your application there are two steps sending request generate upload url will respond with hmlr that can this only active 10 minutes after creation endpoint also return id when using submit uploaded via process subject security scanning have been 180 days which point they removed view technical guide specification web version opens new tab how works diagram demonstrates support users user sends system then use test does currently provide environment integrators our business gateway apis instead ve provided example code demonstrate what expect see developing own services stubs please note plans release sandbox developers future exact date confirmed general testing guidance visit"
   },
   {
-    "title": "Submit an application to change the Land Register APIs",
-    "description": "Use this service to help lodge applications with HMLR to update the register or create a new lease or transfer of part",
-    "section": "Find an API",
-    "url": "/bg-dev-pack-redesign/apis/submit-an-application-to-change-the-land-register/",
-    "tokens": "overview this new service will help lodge applications with hmlr update register create lease transfer part faster more responsive than before identify errors prior acceptance application result fewer requisitions improved experience customers using api mean that are only accepted onto day list when data provided both valid correct validation significantly reduce number avoidable administrative common mistakes such name discrepancies missing details increase our ability automate view technical specifications opens tab json version apis send document rest allows users upload url use their documents system submit complete documentation submitted notifications receive acknowledge about throughout submission process information provides specific attach message text messages existing includes replies correspondence received from attaching sent download way created by sometimes terms describe work commonly used definitions visit glossary"
-  },
-  {
     "title": "Submit an application API",
     "description": "Use this service to provide data to HMLR for updating the register",
     "section": "Submit an application to change the Land Register APIs",
@@ -349,5 +342,12 @@
     "section": "Release notes",
     "url": "/bg-dev-pack-redesign/support/news/release-notes-2026-11/",
     "tokens": "updated 26 november 2026 message id now returned notifications developer pack links version 2 1 api specification changes listed these release notes are attach submit application information they include enhancements fixes documentation improvements this introduces following document ids attached documents field already create when need anything messages use can fields match each notification sent especially useful failed attachments because tells which one your integration validates payloads against our schemas update latest note adding required payload sometimes breaking change consider part request return value updates v1 get returns always present attachment success new layout individual sections have changed bookmarked section old bookmark data completion fix object naming clash introduced with october names json responses renamed objects wherever appear charge doccharge documentdetails registerdocumentdetails organization organisation address addressforservice propertyaddress docpropertyaddress privateindividual docprivateindividual code reads generate from regenerate response corrections post v2 applications 202 includes wrapper matching shows that 401 problemdetail how behaves date format dates yyyy mm dd instead affects registration current proprietorship content pages make easier find will apply same approach other coming months"
+  },
+  {
+    "title": "Submit an application to change the Land Register APIs",
+    "description": "Use this service to help lodge applications with HMLR to update the register or create a new lease or transfer of part",
+    "section": "Find an API",
+    "url": "/bg-dev-pack-redesign/apis/submit-an-application-to-change-the-land-register/",
+    "tokens": "overview this new service will help lodge applications with hmlr update register create lease transfer part faster more responsive than before identify errors prior acceptance application result fewer requisitions improved experience customers using api mean that are only accepted onto day list when data provided both valid correct validation significantly reduce number avoidable administrative common mistakes such name discrepancies missing details increase our ability automate warning start building against these apis contact integration support team channelpartners landregistry gov uk they can your view technical specifications opens tab json version send document rest allows users upload url use their documents system submit complete documentation submitted notifications receive acknowledge about throughout submission process information provides specific attach message text messages existing includes replies correspondence received from attaching sent download way created by sometimes terms describe work commonly used definitions visit glossary"
   }
 ]
